@@ -2,7 +2,7 @@
 title: "Mojtaba A. Farahani"
 ---
 
-## Postdoctoral Researcher in Smart Manufacturing Analytics
+## Physical AI and Industrial AI Researcher
 
 :::: {.home-intro}
 
@@ -11,9 +11,11 @@ title: "Mojtaba A. Farahani"
 :::
 
 ::: {.home-summary}
-I am a postdoctoral researcher at the University of South Carolina working on data-driven analytics for smart manufacturing systems.
+I am a Postdoctoral Fellow at the University of South Carolina. I study AI systems for manufacturing that analyze industrial data, reason about it, and recommend what to do next, with a person approving each recommended action.
 
-My research develops AI-enabled methods for understanding, forecasting, and improving complex manufacturing systems through time-series analytics, machine learning, deep learning, digital twins, agentic AI, and collaborative industrial intelligence. I am especially interested in methods that connect data-rich manufacturing environments with trustworthy decision support.
+My work covers agentic AI and multi-agent systems, physical AI, time-series machine learning, federated learning, and digital twins. I earned my Ph.D. in Industrial Engineering at West Virginia University, where I led the time-series analytics task of a multi-institution NSF-funded project.
+
+[Google Scholar](https://scholar.google.com/citations?user=UrrZxRAAAAAJ&hl=en) | [GitHub](https://github.com/tamoraji) | [LinkedIn](https://www.linkedin.com/in/askarzadeh-mojtaba/) | [CV](files/Academic_CV.pdf)
 :::
 
 ::::
@@ -21,30 +23,32 @@ My research develops AI-enabled methods for understanding, forecasting, and impr
 ## At a Glance
 
 **Current role:** Postdoctoral Fellow, University of South Carolina  
-**Research area:** Smart manufacturing analytics and industrial AI  
+**Research area:** Agentic AI, physical AI, and time-series analytics for smart manufacturing  
 **Training:** Ph.D. in Industrial Engineering, West Virginia University  
 **Dissertation:** *A Data-driven Time-Series Analytics Framework for Smart Manufacturing Systems*
 
 ## Research Focus
 
+- Agentic AI and multi-agent systems for manufacturing decision support, with human approval.
+- Physical AI: connecting AI reasoning to robots and equipment on the factory floor.
 - Time-series forecasting, classification, and pattern recognition for smart manufacturing.
 - Machine learning and deep learning for quality improvement, defect detection, and predictive maintenance.
-- Agentic AI, multi-agent systems, and digital twins for manufacturing decision support.
 - Federated learning and blockchain-enabled analytics for secure collaborative manufacturing.
 
 ## Selected Work
 
-- Experimental evaluation of time-series forecasting and classification algorithms for smart manufacturing systems.
+- [Multi-agent system for prescriptive maintenance](https://github.com/tamoraji/smart_manufacturing_mas_code), published in the *Journal of Manufacturing Systems* (2026).
+- Benchmarks of time-series [forecasting](https://github.com/tamoraji/PyTSF-MfG) and [classification](https://github.com/tamoraji/TSC_Repo) algorithms on public manufacturing datasets.
 - Real-time defect detection and classification in robotic assembly lines.
 - Digital twin enabled robot collision detection using time-series forecasting.
 - Federated learning and blockchain frameworks for privacy-preserving manufacturing analytics.
 
 ## Navigate
 
-- [News](news.qmd): Recent updates.
 - [Research](research.qmd): Research themes and current directions.
 - [Publications](publications.qmd): Journal articles, conference papers, preprints, and reports.
 - [Projects](projects.qmd): Selected research and applied engineering projects.
 - [Teaching](teaching.qmd): Teaching experience and course support.
 - [CV](cv.qmd): Concise web CV and downloadable academic CV.
+- [Achievements](achievements.qmd): Talks, service, and awards.
 - [Contact](contact.qmd): Email and professional profiles.

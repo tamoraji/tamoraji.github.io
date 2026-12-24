@@ -97,10 +97,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./news.html"> 
-<span class="menu-text">News</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
   </li>  
@@ -144,13 +140,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#time-series-analytics-for-smart-manufacturing" id="toc-time-series-analytics-for-smart-manufacturing" class="nav-link active" data-scroll-target="#time-series-analytics-for-smart-manufacturing">Time-Series Analytics for Smart Manufacturing</a></li>
+  <li><a href="#multi-agent-system-for-prescriptive-maintenance" id="toc-multi-agent-system-for-prescriptive-maintenance" class="nav-link active" data-scroll-target="#multi-agent-system-for-prescriptive-maintenance">Multi-Agent System for Prescriptive Maintenance</a></li>
+  <li><a href="#multi-factory-monitoring-and-simulation" id="toc-multi-factory-monitoring-and-simulation" class="nav-link" data-scroll-target="#multi-factory-monitoring-and-simulation">Multi-Factory Monitoring and Simulation</a></li>
+  <li><a href="#time-series-analytics-for-smart-manufacturing" id="toc-time-series-analytics-for-smart-manufacturing" class="nav-link" data-scroll-target="#time-series-analytics-for-smart-manufacturing">Time-Series Analytics for Smart Manufacturing</a></li>
   <li><a href="#manufacturing-time-series-analytics-in-nsf-funded-research" id="toc-manufacturing-time-series-analytics-in-nsf-funded-research" class="nav-link" data-scroll-target="#manufacturing-time-series-analytics-in-nsf-funded-research">Manufacturing Time-Series Analytics in NSF-Funded Research</a></li>
   <li><a href="#real-time-defect-detection-in-robotic-assembly" id="toc-real-time-defect-detection-in-robotic-assembly" class="nav-link" data-scroll-target="#real-time-defect-detection-in-robotic-assembly">Real-Time Defect Detection in Robotic Assembly</a></li>
   <li><a href="#federated-learning-and-blockchain-for-smart-manufacturing" id="toc-federated-learning-and-blockchain-for-smart-manufacturing" class="nav-link" data-scroll-target="#federated-learning-and-blockchain-for-smart-manufacturing">Federated Learning and Blockchain for Smart Manufacturing</a></li>
   <li><a href="#rocket-assembly-line-testbed-as-a-service" id="toc-rocket-assembly-line-testbed-as-a-service" class="nav-link" data-scroll-target="#rocket-assembly-line-testbed-as-a-service">Rocket Assembly Line Testbed as a Service</a></li>
-  <li><a href="#agentic-ai-and-multi-agent-systems-in-smart-manufacturing" id="toc-agentic-ai-and-multi-agent-systems-in-smart-manufacturing" class="nav-link" data-scroll-target="#agentic-ai-and-multi-agent-systems-in-smart-manufacturing">Agentic AI and Multi-Agent Systems in Smart Manufacturing</a></li>
   <li><a href="#digital-twin-enabled-robot-collision-detection" id="toc-digital-twin-enabled-robot-collision-detection" class="nav-link" data-scroll-target="#digital-twin-enabled-robot-collision-detection">Digital Twin Enabled Robot Collision Detection</a></li>
+  <li><a href="#smresearchclaw-llm-research-assistant-workbench" id="toc-smresearchclaw-llm-research-assistant-workbench" class="nav-link" data-scroll-target="#smresearchclaw-llm-research-assistant-workbench">SMResearchClaw: LLM Research-Assistant Workbench</a></li>
   </ul>
 </nav>
     </div>
@@ -176,16 +174,32 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="multi-agent-system-for-prescriptive-maintenance" class="level2">
+<h2 class="anchored" data-anchor-id="multi-agent-system-for-prescriptive-maintenance">Multi-Agent System for Prescriptive Maintenance</h2>
+<p>An LLM planner agent selects tools and sequences perception, preprocessing, analysis, and optimization agents to turn machine data into a maintenance plan. A person approves, edits, or rejects the plan, and every decision is logged.</p>
+<p><strong>Methods:</strong> LLM planning (Gemini, or local models through Ollama), multi-agent systems, output validation with rule-based fallback, human approval.</p>
+<p><strong>Contribution:</strong> designed the framework and built the system, then ran it end to end on two public manufacturing datasets.</p>
+<p><strong>Code:</strong> <a href="https://github.com/tamoraji/smart_manufacturing_mas_code">smart_manufacturing_mas_code</a></p>
+<p><strong>Related output:</strong> <em>Hybrid agentic AI and multi-agent systems in smart manufacturing,</em> Journal of Manufacturing Systems, 2026.</p>
+</section>
+<section id="multi-factory-monitoring-and-simulation" class="level2">
+<h2 class="anchored" data-anchor-id="multi-factory-monitoring-and-simulation">Multi-Factory Monitoring and Simulation</h2>
+<p>This system shows two university factory testbeds, at West Virginia University and the University of South Carolina, in one dashboard with the same KPIs. It replays recorded sensor data, raises alerts, logs analyst decisions, and compares monitored performance with simulated scenarios.</p>
+<p><strong>Methods:</strong> Python, Docker, MQTT, InfluxDB, JavaScript, discrete-time KPI simulation.</p>
+<p><strong>Contribution:</strong> built the KPI, alert, decision, simulation, and dashboard layers on the Testbed as a Service (TaaS) framework by McCormick and Wuest.</p>
+<p><strong>Code:</strong> <a href="https://github.com/tamoraji/multi-factory-monitor">multi-factory-monitor</a></p>
+</section>
 <section id="time-series-analytics-for-smart-manufacturing" class="level2">
 <h2 class="anchored" data-anchor-id="time-series-analytics-for-smart-manufacturing">Time-Series Analytics for Smart Manufacturing</h2>
 <p>This project develops data-driven methods for extracting operational insight from manufacturing time-series data. The work focuses on forecasting, classification, pattern recognition, anomaly detection, and model evaluation in smart manufacturing environments.</p>
 <p><strong>Methods:</strong> machine learning, deep learning, time-series forecasting, time-series classification, benchmark experiments, manufacturing data analytics.</p>
 <p><strong>Contribution:</strong> built and evaluated analytics workflows that help connect high-frequency manufacturing data with process monitoring, predictive maintenance, and quality improvement.</p>
+<p><strong>Code:</strong> <a href="https://github.com/tamoraji/PyTSF-MfG">PyTSF-MfG</a> (forecasting) and <a href="https://github.com/tamoraji/TSC_Repo">TSC_Repo</a> (classification)</p>
 <p><strong>Related outputs:</strong> publications on time-series forecasting, classification, high-resolution classification, and pattern recognition in smart manufacturing systems.</p>
 </section>
 <section id="manufacturing-time-series-analytics-in-nsf-funded-research" class="level2">
 <h2 class="anchored" data-anchor-id="manufacturing-time-series-analytics-in-nsf-funded-research">Manufacturing Time-Series Analytics in NSF-Funded Research</h2>
-<p>This work contributed to NSF-funded research on manufacturing analytics at West Virginia University. The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.</p>
+<p>This work contributed to NSF-funded research on manufacturing analytics at West Virginia University (NSF Grant No.&nbsp;2119654). The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.</p>
 <p><strong>Methods:</strong> benchmark design, experimental evaluation, manufacturing datasets, statistical and machine learning models, deep learning architectures.</p>
 <p><strong>Contribution:</strong> led the manufacturing time-series analytics task and helped define how forecasting and classification algorithms can be assessed for industrial use cases.</p>
 <p><strong>Related outputs:</strong> journal publications in Robotics and Computer-Integrated Manufacturing, Journal of Manufacturing Systems, and Manufacturing Letters.</p>
@@ -194,15 +208,15 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="real-time-defect-detection-in-robotic-assembly">Real-Time Defect Detection in Robotic Assembly</h2>
 <p>This project applies machine learning to real-time defect detection and classification in robotic assembly lines. The goal is to connect sensor-rich robotic assembly data with fast quality assessment and actionable process feedback.</p>
 <p><strong>Methods:</strong> supervised machine learning, feature extraction, classification, real-time monitoring, robotic assembly data analysis.</p>
-<p><strong>Contribution:</strong> contributed to an ML framework for detecting and classifying defects during robotic assembly operations.</p>
+<p><strong>Contribution:</strong> led the time-series analytics, with collaborators, in an ML framework for detecting and classifying defects during robotic assembly.</p>
 <p><strong>Related output:</strong> <em>Real-time defect detection and classification in robotic assembly lines: A machine learning framework.</em></p>
 </section>
 <section id="federated-learning-and-blockchain-for-smart-manufacturing" class="level2">
 <h2 class="anchored" data-anchor-id="federated-learning-and-blockchain-for-smart-manufacturing">Federated Learning and Blockchain for Smart Manufacturing</h2>
 <p>This project explores secure collaborative AI for manufacturing systems where organizations may need to learn from distributed data without exposing sensitive operational information.</p>
 <p><strong>Methods:</strong> federated learning, blockchain, deep learning for time-series forecasting, privacy-preserving analytics, collaborative manufacturing systems.</p>
-<p><strong>Contribution:</strong> investigates how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.</p>
-<p><strong>Related outputs:</strong> publications on federated learning for smart manufacturing and blockchain-empowered federated learning applications.</p>
+<p><strong>Contribution:</strong> advises research on how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.</p>
+<p><strong>Related outputs:</strong> publications on federated learning for smart manufacturing, digital supply networks, and blockchain-based data sharing.</p>
 </section>
 <section id="rocket-assembly-line-testbed-as-a-service" class="level2">
 <h2 class="anchored" data-anchor-id="rocket-assembly-line-testbed-as-a-service">Rocket Assembly Line Testbed as a Service</h2>
@@ -211,19 +225,19 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Contribution:</strong> contributed to the comparison of data acquisition strategies and the design of a testbed-as-a-service framework for manufacturing analytics research.</p>
 <p><strong>Related output:</strong> <em>Rocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.</em></p>
 </section>
-<section id="agentic-ai-and-multi-agent-systems-in-smart-manufacturing" class="level2">
-<h2 class="anchored" data-anchor-id="agentic-ai-and-multi-agent-systems-in-smart-manufacturing">Agentic AI and Multi-Agent Systems in Smart Manufacturing</h2>
-<p>This project investigates how agentic AI and multi-agent systems can support decision-making in smart manufacturing. The work focuses on coordinating autonomous or semi-autonomous agents for diagnosis, planning, maintenance, and system-level decision support.</p>
-<p><strong>Methods:</strong> agentic AI, multi-agent systems, industrial AI, smart manufacturing decision support.</p>
-<p><strong>Contribution:</strong> frames the role of agent-based intelligence in manufacturing systems and identifies opportunities for hybrid human-AI and multi-agent workflows.</p>
-<p><strong>Related output:</strong> <em>Hybrid agentic AI and multi-agent systems in smart manufacturing.</em></p>
-</section>
 <section id="digital-twin-enabled-robot-collision-detection" class="level2">
 <h2 class="anchored" data-anchor-id="digital-twin-enabled-robot-collision-detection">Digital Twin Enabled Robot Collision Detection</h2>
 <p>This project connects digital twins, robot monitoring, and time-series forecasting to detect and anticipate collision-related behavior in robotic systems.</p>
 <p><strong>Methods:</strong> digital twins, robot analytics, time-series forecasting, collision detection, predictive monitoring.</p>
 <p><strong>Contribution:</strong> contributed to a digital twin enabled approach for robot collision detection using time-series forecasting methods.</p>
 <p><strong>Related output:</strong> <em>Digital twin enabled robot collision detection using time series forecasting.</em></p>
+</section>
+<section id="smresearchclaw-llm-research-assistant-workbench" class="level2">
+<h2 class="anchored" data-anchor-id="smresearchclaw-llm-research-assistant-workbench">SMResearchClaw: LLM Research-Assistant Workbench</h2>
+<p>This workbench extends the open-source AutoResearchClaw. It turns a research question into a supervised literature review or paper, with human approval at each gate.</p>
+<p><strong>Methods:</strong> Python, FastAPI, LLM APIs, claim-to-source checking.</p>
+<p><strong>Contribution:</strong> built a citation-integrity gate that checks claims against their sources and blocks fabricated or out-of-corpus citations.</p>
+<p><strong>Status:</strong> in development; the code is not public.</p>
 
 
 </section>

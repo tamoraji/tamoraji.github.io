@@ -4,7 +4,7 @@ title: "Research"
 
 ## Research Overview
 
-My research develops data-driven and AI-enabled methods for smart manufacturing systems. I work at the intersection of industrial engineering, time-series analytics, machine learning, deep learning, and collaborative manufacturing intelligence, with an emphasis on methods that can support real manufacturing decisions.
+My research develops AI methods for smart manufacturing systems. I work on agentic AI, physical AI, time-series analytics, and federated learning, with an emphasis on methods that support real manufacturing decisions and keep a person in charge of them.
 
 The central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments.
 
@@ -17,6 +17,14 @@ The central goal of my work is to help manufacturing systems use data more effec
 - How can agentic AI, multi-agent systems, and digital twins support smart manufacturing operations?
 
 ## Research Themes
+
+### Agentic AI and Multi-Agent Systems
+
+I study how AI agents can support diagnosis, planning, and maintenance in manufacturing. In our 2026 paper in the *Journal of Manufacturing Systems*, an LLM planner agent coordinates perception, preprocessing, analytics, and optimization agents for prescriptive maintenance, and a person approves each recommended action. The [code is on GitHub](https://github.com/tamoraji/smart_manufacturing_mas_code).
+
+### Physical AI for Manufacturing
+
+I work on agentic AI architectures that connect LLM-driven reasoning to execution on the factory floor. This includes advising research that extends federated learning to robotic environments with NVIDIA Isaac Sim and ROS 2.
 
 ### Time-Series Analytics for Smart Manufacturing
 
@@ -36,17 +44,11 @@ My research uses deep learning for forecasting, classification, predictive maint
 
 Current work includes deep learning architectures for manufacturing time-series forecasting and classification, including collaborative settings where data is distributed across partners.
 
-### Agentic AI and Multi-Agent Systems
-
-I study Agentic AI and multi-agent systems for decision support in manufacturing. This includes exploring how autonomous and semi-autonomous agents can support diagnosis, planning, maintenance, and coordination across complex production environments.
-
-This direction examines how agent-based intelligence can complement human expertise and existing industrial systems.
-
 ### Digital Twins and Digital Supply Networks
 
 Digital twins and digital supply networks can connect physical operations with analytical models, simulation, and system-level visibility. My work explores how these technologies can support manufacturing resilience, collaboration, and performance improvement.
 
-Related work includes digital twin enabled robot monitoring and time-series forecasting for collision detection.
+Related work includes digital twin enabled robot collision detection with time-series forecasting, and a review of digital twin enabled human-robot collaboration.
 
 ### Federated Learning and Blockchain for Secure Collaboration
 
@@ -56,7 +58,7 @@ This theme supports a broader research direction in secure digital supply networ
 
 ## Current Directions
 
-- **Agentic AI for smart manufacturing:** studying how agentic AI and multi-agent systems can support planning, diagnosis, coordination, and decision support.
+- **Agentic and physical AI for smart manufacturing:** connecting LLM-driven reasoning to human-approved actions in manufacturing.
 - **Secure collaborative manufacturing analytics:** integrating federated learning, blockchain, and deep learning for privacy-preserving industrial AI.
 - **Digital twins and robotic systems:** using time-series forecasting and digital twin models for robot monitoring and collision detection.
 - **Practical AI/ML guidance for industry:** developing applied guidance for manufacturing organizations adopting time-series analytics, machine learning, and deep learning.

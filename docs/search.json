@@ -25,14 +25,14 @@
     "href": "contact.html#collaboration-interests",
     "title": "Contact",
     "section": "Collaboration Interests",
-    "text": "Collaboration Interests\nI am especially interested in collaboration related to:\n\nSmart manufacturing analytics.\nManufacturing time-series forecasting and classification.\nMachine learning and deep learning for industrial systems.\nDigital twins and robotic manufacturing systems.\nAgentic AI and multi-agent systems.\nFederated learning and blockchain-enabled collaborative manufacturing."
+    "text": "Collaboration Interests\nI am especially interested in collaboration related to:\n\nAgentic AI and multi-agent systems.\nPhysical AI for manufacturing.\nSmart manufacturing analytics.\nManufacturing time-series forecasting and classification.\nMachine learning and deep learning for industrial systems.\nDigital twins and robotic manufacturing systems.\nFederated learning and blockchain-enabled collaborative manufacturing."
   },
   {
     "objectID": "contact.html#location",
     "href": "contact.html#location",
     "title": "Contact",
     "section": "Location",
-    "text": "Location\nUniversity of South Carolina\nColumbia, South Carolina, USA"
+    "text": "Location\nBoston, Massachusetts, USA"
   },
   {
     "objectID": "cv.html",
@@ -60,21 +60,21 @@
     "href": "cv.html#research-interests",
     "title": "CV",
     "section": "Research Interests",
-    "text": "Research Interests\n\nSmart manufacturing systems\nTime-series analytics\nMachine learning and deep learning\nAgentic AI and multi-agent systems\nDigital twins and digital supply networks\nFederated learning and blockchain-enabled collaborative manufacturing"
+    "text": "Research Interests\n\nAgentic AI and multi-agent systems\nPhysical AI and embodied AI for manufacturing\nTime-series analytics\nMachine learning and deep learning\nSmart manufacturing systems\nDigital twins and digital supply networks\nFederated learning and blockchain-enabled collaborative manufacturing"
   },
   {
     "objectID": "cv.html#selected-publications",
     "href": "cv.html#selected-publications",
     "title": "CV",
     "section": "Selected Publications",
-    "text": "Selected Publications\n\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025). Time-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms. Robotics and Computer-Integrated Manufacturing.\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025). Time-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms. Robotics and Computer-Integrated Manufacturing.\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023). Time-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology. Journal of Manufacturing Systems.\n\nSee the Publications page for the full publication list."
+    "text": "Selected Publications\n\nFarahani, M. A., Khan, M. I., & Wuest, T. (2026). Hybrid agentic AI and multi-agent systems in smart manufacturing. Journal of Manufacturing Systems.\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025). Time-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms. Robotics and Computer-Integrated Manufacturing.\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025). Time-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms. Robotics and Computer-Integrated Manufacturing.\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023). Time-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology. Journal of Manufacturing Systems.\n\nSee the Publications page for the full publication list."
   },
   {
     "objectID": "cv.html#selected-projects",
     "href": "cv.html#selected-projects",
     "title": "CV",
     "section": "Selected Projects",
-    "text": "Selected Projects\n\nTime-series analytics for smart manufacturing systems.\nReal-time defect detection and classification in robotic assembly lines.\nFederated learning and blockchain for secure collaborative manufacturing.\nAgentic AI and multi-agent systems in smart manufacturing.\nDigital twin enabled robot collision detection.\n\nSee the Projects page for project summaries."
+    "text": "Selected Projects\n\nMulti-agent system for prescriptive maintenance.\nTime-series analytics for smart manufacturing systems.\nReal-time defect detection and classification in robotic assembly lines.\nFederated learning and blockchain for secure collaborative manufacturing.\nDigital twin enabled robot collision detection.\n\nSee the Projects page for project summaries."
   },
   {
     "objectID": "cv.html#teaching",
@@ -95,35 +95,49 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "This project develops data-driven methods for extracting operational insight from manufacturing time-series data. The work focuses on forecasting, classification, pattern recognition, anomaly detection, and model evaluation in smart manufacturing environments.\nMethods: machine learning, deep learning, time-series forecasting, time-series classification, benchmark experiments, manufacturing data analytics.\nContribution: built and evaluated analytics workflows that help connect high-frequency manufacturing data with process monitoring, predictive maintenance, and quality improvement.\nRelated outputs: publications on time-series forecasting, classification, high-resolution classification, and pattern recognition in smart manufacturing systems."
+    "text": "An LLM planner agent selects tools and sequences perception, preprocessing, analysis, and optimization agents to turn machine data into a maintenance plan. A person approves, edits, or rejects the plan, and every decision is logged.\nMethods: LLM planning (Gemini, or local models through Ollama), multi-agent systems, output validation with rule-based fallback, human approval.\nContribution: designed the framework and built the system, then ran it end to end on two public manufacturing datasets.\nCode: smart_manufacturing_mas_code\nRelated output: Hybrid agentic AI and multi-agent systems in smart manufacturing, Journal of Manufacturing Systems, 2026."
+  },
+  {
+    "objectID": "projects.html#multi-agent-system-for-prescriptive-maintenance",
+    "href": "projects.html#multi-agent-system-for-prescriptive-maintenance",
+    "title": "Projects",
+    "section": "",
+    "text": "An LLM planner agent selects tools and sequences perception, preprocessing, analysis, and optimization agents to turn machine data into a maintenance plan. A person approves, edits, or rejects the plan, and every decision is logged.\nMethods: LLM planning (Gemini, or local models through Ollama), multi-agent systems, output validation with rule-based fallback, human approval.\nContribution: designed the framework and built the system, then ran it end to end on two public manufacturing datasets.\nCode: smart_manufacturing_mas_code\nRelated output: Hybrid agentic AI and multi-agent systems in smart manufacturing, Journal of Manufacturing Systems, 2026."
+  },
+  {
+    "objectID": "projects.html#multi-factory-monitoring-and-simulation",
+    "href": "projects.html#multi-factory-monitoring-and-simulation",
+    "title": "Projects",
+    "section": "Multi-Factory Monitoring and Simulation",
+    "text": "Multi-Factory Monitoring and Simulation\nThis system shows two university factory testbeds, at West Virginia University and the University of South Carolina, in one dashboard with the same KPIs. It replays recorded sensor data, raises alerts, logs analyst decisions, and compares monitored performance with simulated scenarios.\nMethods: Python, Docker, MQTT, InfluxDB, JavaScript, discrete-time KPI simulation.\nContribution: built the KPI, alert, decision, simulation, and dashboard layers on the Testbed as a Service (TaaS) framework by McCormick and Wuest.\nCode: multi-factory-monitor"
   },
   {
     "objectID": "projects.html#time-series-analytics-for-smart-manufacturing",
     "href": "projects.html#time-series-analytics-for-smart-manufacturing",
     "title": "Projects",
-    "section": "",
-    "text": "This project develops data-driven methods for extracting operational insight from manufacturing time-series data. The work focuses on forecasting, classification, pattern recognition, anomaly detection, and model evaluation in smart manufacturing environments.\nMethods: machine learning, deep learning, time-series forecasting, time-series classification, benchmark experiments, manufacturing data analytics.\nContribution: built and evaluated analytics workflows that help connect high-frequency manufacturing data with process monitoring, predictive maintenance, and quality improvement.\nRelated outputs: publications on time-series forecasting, classification, high-resolution classification, and pattern recognition in smart manufacturing systems."
+    "section": "Time-Series Analytics for Smart Manufacturing",
+    "text": "Time-Series Analytics for Smart Manufacturing\nThis project develops data-driven methods for extracting operational insight from manufacturing time-series data. The work focuses on forecasting, classification, pattern recognition, anomaly detection, and model evaluation in smart manufacturing environments.\nMethods: machine learning, deep learning, time-series forecasting, time-series classification, benchmark experiments, manufacturing data analytics.\nContribution: built and evaluated analytics workflows that help connect high-frequency manufacturing data with process monitoring, predictive maintenance, and quality improvement.\nCode: PyTSF-MfG (forecasting) and TSC_Repo (classification)\nRelated outputs: publications on time-series forecasting, classification, high-resolution classification, and pattern recognition in smart manufacturing systems."
   },
   {
     "objectID": "projects.html#manufacturing-time-series-analytics-in-nsf-funded-research",
     "href": "projects.html#manufacturing-time-series-analytics-in-nsf-funded-research",
     "title": "Projects",
     "section": "Manufacturing Time-Series Analytics in NSF-Funded Research",
-    "text": "Manufacturing Time-Series Analytics in NSF-Funded Research\nThis work contributed to NSF-funded research on manufacturing analytics at West Virginia University. The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.\nMethods: benchmark design, experimental evaluation, manufacturing datasets, statistical and machine learning models, deep learning architectures.\nContribution: led the manufacturing time-series analytics task and helped define how forecasting and classification algorithms can be assessed for industrial use cases.\nRelated outputs: journal publications in Robotics and Computer-Integrated Manufacturing, Journal of Manufacturing Systems, and Manufacturing Letters."
+    "text": "Manufacturing Time-Series Analytics in NSF-Funded Research\nThis work contributed to NSF-funded research on manufacturing analytics at West Virginia University (NSF Grant No. 2119654). The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.\nMethods: benchmark design, experimental evaluation, manufacturing datasets, statistical and machine learning models, deep learning architectures.\nContribution: led the manufacturing time-series analytics task and helped define how forecasting and classification algorithms can be assessed for industrial use cases.\nRelated outputs: journal publications in Robotics and Computer-Integrated Manufacturing, Journal of Manufacturing Systems, and Manufacturing Letters."
   },
   {
     "objectID": "projects.html#real-time-defect-detection-in-robotic-assembly",
     "href": "projects.html#real-time-defect-detection-in-robotic-assembly",
     "title": "Projects",
     "section": "Real-Time Defect Detection in Robotic Assembly",
-    "text": "Real-Time Defect Detection in Robotic Assembly\nThis project applies machine learning to real-time defect detection and classification in robotic assembly lines. The goal is to connect sensor-rich robotic assembly data with fast quality assessment and actionable process feedback.\nMethods: supervised machine learning, feature extraction, classification, real-time monitoring, robotic assembly data analysis.\nContribution: contributed to an ML framework for detecting and classifying defects during robotic assembly operations.\nRelated output: Real-time defect detection and classification in robotic assembly lines: A machine learning framework."
+    "text": "Real-Time Defect Detection in Robotic Assembly\nThis project applies machine learning to real-time defect detection and classification in robotic assembly lines. The goal is to connect sensor-rich robotic assembly data with fast quality assessment and actionable process feedback.\nMethods: supervised machine learning, feature extraction, classification, real-time monitoring, robotic assembly data analysis.\nContribution: led the time-series analytics, with collaborators, in an ML framework for detecting and classifying defects during robotic assembly.\nRelated output: Real-time defect detection and classification in robotic assembly lines: A machine learning framework."
   },
   {
     "objectID": "projects.html#federated-learning-and-blockchain-for-smart-manufacturing",
     "href": "projects.html#federated-learning-and-blockchain-for-smart-manufacturing",
     "title": "Projects",
     "section": "Federated Learning and Blockchain for Smart Manufacturing",
-    "text": "Federated Learning and Blockchain for Smart Manufacturing\nThis project explores secure collaborative AI for manufacturing systems where organizations may need to learn from distributed data without exposing sensitive operational information.\nMethods: federated learning, blockchain, deep learning for time-series forecasting, privacy-preserving analytics, collaborative manufacturing systems.\nContribution: investigates how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.\nRelated outputs: publications on federated learning for smart manufacturing and blockchain-empowered federated learning applications."
+    "text": "Federated Learning and Blockchain for Smart Manufacturing\nThis project explores secure collaborative AI for manufacturing systems where organizations may need to learn from distributed data without exposing sensitive operational information.\nMethods: federated learning, blockchain, deep learning for time-series forecasting, privacy-preserving analytics, collaborative manufacturing systems.\nContribution: advises research on how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.\nRelated outputs: publications on federated learning for smart manufacturing, digital supply networks, and blockchain-based data sharing."
   },
   {
     "objectID": "projects.html#rocket-assembly-line-testbed-as-a-service",
@@ -133,13 +147,6 @@
     "text": "Rocket Assembly Line Testbed as a Service\nThis project studies data acquisition strategies and testbed-as-a-service models for rocket assembly lines. The work supports repeatable experimentation, data collection, and analytics development for complex manufacturing systems.\nMethods: testbed design, data acquisition, manufacturing systems engineering, experimental infrastructure, assembly-line analytics.\nContribution: contributed to the comparison of data acquisition strategies and the design of a testbed-as-a-service framework for manufacturing analytics research.\nRelated output: Rocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies."
   },
   {
-    "objectID": "projects.html#agentic-ai-and-multi-agent-systems-in-smart-manufacturing",
-    "href": "projects.html#agentic-ai-and-multi-agent-systems-in-smart-manufacturing",
-    "title": "Projects",
-    "section": "Agentic AI and Multi-Agent Systems in Smart Manufacturing",
-    "text": "Agentic AI and Multi-Agent Systems in Smart Manufacturing\nThis project investigates how agentic AI and multi-agent systems can support decision-making in smart manufacturing. The work focuses on coordinating autonomous or semi-autonomous agents for diagnosis, planning, maintenance, and system-level decision support.\nMethods: agentic AI, multi-agent systems, industrial AI, smart manufacturing decision support.\nContribution: frames the role of agent-based intelligence in manufacturing systems and identifies opportunities for hybrid human-AI and multi-agent workflows.\nRelated output: Hybrid agentic AI and multi-agent systems in smart manufacturing."
-  },
-  {
     "objectID": "projects.html#digital-twin-enabled-robot-collision-detection",
     "href": "projects.html#digital-twin-enabled-robot-collision-detection",
     "title": "Projects",
@@ -147,18 +154,25 @@
     "text": "Digital Twin Enabled Robot Collision Detection\nThis project connects digital twins, robot monitoring, and time-series forecasting to detect and anticipate collision-related behavior in robotic systems.\nMethods: digital twins, robot analytics, time-series forecasting, collision detection, predictive monitoring.\nContribution: contributed to a digital twin enabled approach for robot collision detection using time-series forecasting methods.\nRelated output: Digital twin enabled robot collision detection using time series forecasting."
   },
   {
+    "objectID": "projects.html#smresearchclaw-llm-research-assistant-workbench",
+    "href": "projects.html#smresearchclaw-llm-research-assistant-workbench",
+    "title": "Projects",
+    "section": "SMResearchClaw: LLM Research-Assistant Workbench",
+    "text": "SMResearchClaw: LLM Research-Assistant Workbench\nThis workbench extends the open-source AutoResearchClaw. It turns a research question into a supervised literature review or paper, with human approval at each gate.\nMethods: Python, FastAPI, LLM APIs, claim-to-source checking.\nContribution: built a citation-integrity gate that checks claims against their sources and blocks fabricated or out-of-corpus citations.\nStatus: in development; the code is not public."
+  },
+  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "My research develops data-driven and AI-enabled methods for smart manufacturing systems. I work at the intersection of industrial engineering, time-series analytics, machine learning, deep learning, and collaborative manufacturing intelligence, with an emphasis on methods that can support real manufacturing decisions.\nThe central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments."
+    "text": "My research develops AI methods for smart manufacturing systems. I work on agentic AI, physical AI, time-series analytics, and federated learning, with an emphasis on methods that support real manufacturing decisions and keep a person in charge of them.\nThe central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments."
   },
   {
     "objectID": "research.html#research-overview",
     "href": "research.html#research-overview",
     "title": "Research",
     "section": "",
-    "text": "My research develops data-driven and AI-enabled methods for smart manufacturing systems. I work at the intersection of industrial engineering, time-series analytics, machine learning, deep learning, and collaborative manufacturing intelligence, with an emphasis on methods that can support real manufacturing decisions.\nThe central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments."
+    "text": "My research develops AI methods for smart manufacturing systems. I work on agentic AI, physical AI, time-series analytics, and federated learning, with an emphasis on methods that support real manufacturing decisions and keep a person in charge of them.\nThe central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments."
   },
   {
     "objectID": "research.html#core-questions",
@@ -172,119 +186,84 @@
     "href": "research.html#research-themes",
     "title": "Research",
     "section": "Research Themes",
-    "text": "Research Themes\n\nTime-Series Analytics for Smart Manufacturing\nManufacturing systems generate high-frequency, multivariate, and heterogeneous time-series data. My work studies forecasting, classification, anomaly detection, and pattern recognition methods that help translate these streams into process insight and operational decisions.\nRelated work includes research on time-series forecasting, time-series classification, high-resolution classification, and time-series pattern recognition in smart manufacturing systems.\n\n\nIndustrial AI and Machine Learning\nI apply machine learning to manufacturing problems such as process monitoring, predictive maintenance, quality prediction, and defect detection. This includes both model development and experimental evaluation of algorithms in realistic industrial settings.\nThis theme connects to projects on real-time defect detection, robotic assembly, directed energy deposition additive manufacturing, and hybrid physics-based/data-driven modeling.\n\n\nDeep Learning for Manufacturing Analytics\nMy research uses deep learning for forecasting, classification, predictive maintenance, and quality improvement. I am interested in models that can handle temporal dependencies, noisy measurements, and changing manufacturing conditions.\nCurrent work includes deep learning architectures for manufacturing time-series forecasting and classification, including collaborative settings where data is distributed across partners.\n\n\nAgentic AI and Multi-Agent Systems\nI study Agentic AI and multi-agent systems for decision support in manufacturing. This includes exploring how autonomous and semi-autonomous agents can support diagnosis, planning, maintenance, and coordination across complex production environments.\nThis direction examines how agent-based intelligence can complement human expertise and existing industrial systems.\n\n\nDigital Twins and Digital Supply Networks\nDigital twins and digital supply networks can connect physical operations with analytical models, simulation, and system-level visibility. My work explores how these technologies can support manufacturing resilience, collaboration, and performance improvement.\nRelated work includes digital twin enabled robot monitoring and time-series forecasting for collision detection.\n\n\nFederated Learning and Blockchain for Secure Collaboration\nI study privacy-preserving and trustworthy collaborative AI frameworks for smart manufacturing. This includes federated learning and blockchain-enabled approaches for sharing model intelligence across organizations without exposing sensitive manufacturing data.\nThis theme supports a broader research direction in secure digital supply networks and collaborative manufacturing analytics."
+    "text": "Research Themes\n\nAgentic AI and Multi-Agent Systems\nI study how AI agents can support diagnosis, planning, and maintenance in manufacturing. In our 2026 paper in the Journal of Manufacturing Systems, an LLM planner agent coordinates perception, preprocessing, analytics, and optimization agents for prescriptive maintenance, and a person approves each recommended action. The code is on GitHub.\n\n\nPhysical AI for Manufacturing\nI work on agentic AI architectures that connect LLM-driven reasoning to execution on the factory floor. This includes advising research that extends federated learning to robotic environments with NVIDIA Isaac Sim and ROS 2.\n\n\nTime-Series Analytics for Smart Manufacturing\nManufacturing systems generate high-frequency, multivariate, and heterogeneous time-series data. My work studies forecasting, classification, anomaly detection, and pattern recognition methods that help translate these streams into process insight and operational decisions.\nRelated work includes research on time-series forecasting, time-series classification, high-resolution classification, and time-series pattern recognition in smart manufacturing systems.\n\n\nIndustrial AI and Machine Learning\nI apply machine learning to manufacturing problems such as process monitoring, predictive maintenance, quality prediction, and defect detection. This includes both model development and experimental evaluation of algorithms in realistic industrial settings.\nThis theme connects to projects on real-time defect detection, robotic assembly, directed energy deposition additive manufacturing, and hybrid physics-based/data-driven modeling.\n\n\nDeep Learning for Manufacturing Analytics\nMy research uses deep learning for forecasting, classification, predictive maintenance, and quality improvement. I am interested in models that can handle temporal dependencies, noisy measurements, and changing manufacturing conditions.\nCurrent work includes deep learning architectures for manufacturing time-series forecasting and classification, including collaborative settings where data is distributed across partners.\n\n\nDigital Twins and Digital Supply Networks\nDigital twins and digital supply networks can connect physical operations with analytical models, simulation, and system-level visibility. My work explores how these technologies can support manufacturing resilience, collaboration, and performance improvement.\nRelated work includes digital twin enabled robot collision detection with time-series forecasting, and a review of digital twin enabled human-robot collaboration.\n\n\nFederated Learning and Blockchain for Secure Collaboration\nI study privacy-preserving and trustworthy collaborative AI frameworks for smart manufacturing. This includes federated learning and blockchain-enabled approaches for sharing model intelligence across organizations without exposing sensitive manufacturing data.\nThis theme supports a broader research direction in secure digital supply networks and collaborative manufacturing analytics."
   },
   {
     "objectID": "research.html#current-directions",
     "href": "research.html#current-directions",
     "title": "Research",
     "section": "Current Directions",
-    "text": "Current Directions\n\nAgentic AI for smart manufacturing: studying how agentic AI and multi-agent systems can support planning, diagnosis, coordination, and decision support.\nSecure collaborative manufacturing analytics: integrating federated learning, blockchain, and deep learning for privacy-preserving industrial AI.\nDigital twins and robotic systems: using time-series forecasting and digital twin models for robot monitoring and collision detection.\nPractical AI/ML guidance for industry: developing applied guidance for manufacturing organizations adopting time-series analytics, machine learning, and deep learning.\n\nSee the Projects page for selected applications and the Publications page for related papers."
+    "text": "Current Directions\n\nAgentic and physical AI for smart manufacturing: connecting LLM-driven reasoning to human-approved actions in manufacturing.\nSecure collaborative manufacturing analytics: integrating federated learning, blockchain, and deep learning for privacy-preserving industrial AI.\nDigital twins and robotic systems: using time-series forecasting and digital twin models for robot monitoring and collision detection.\nPractical AI/ML guidance for industry: developing applied guidance for manufacturing organizations adopting time-series analytics, machine learning, and deep learning.\n\nSee the Projects page for selected applications and the Publications page for related papers."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Mojtaba A. Farahani",
     "section": "",
-    "text": "I am a postdoctoral researcher at the University of South Carolina working on data-driven analytics for smart manufacturing systems.\nMy research develops AI-enabled methods for understanding, forecasting, and improving complex manufacturing systems through time-series analytics, machine learning, deep learning, digital twins, agentic AI, and collaborative industrial intelligence. I am especially interested in methods that connect data-rich manufacturing environments with trustworthy decision support."
+    "text": "I am a Postdoctoral Fellow at the University of South Carolina. I study AI systems for manufacturing that analyze industrial data, reason about it, and recommend what to do next, with a person approving each recommended action.\nMy work covers agentic AI and multi-agent systems, physical AI, time-series machine learning, federated learning, and digital twins. I earned my Ph.D. in Industrial Engineering at West Virginia University, where I led the time-series analytics task of a multi-institution NSF-funded project.\nGoogle Scholar | GitHub | LinkedIn | CV"
   },
   {
-    "objectID": "index.html#postdoctoral-researcher-in-smart-manufacturing-analytics",
-    "href": "index.html#postdoctoral-researcher-in-smart-manufacturing-analytics",
+    "objectID": "index.html#physical-ai-and-industrial-ai-researcher",
+    "href": "index.html#physical-ai-and-industrial-ai-researcher",
     "title": "Mojtaba A. Farahani",
     "section": "",
-    "text": "I am a postdoctoral researcher at the University of South Carolina working on data-driven analytics for smart manufacturing systems.\nMy research develops AI-enabled methods for understanding, forecasting, and improving complex manufacturing systems through time-series analytics, machine learning, deep learning, digital twins, agentic AI, and collaborative industrial intelligence. I am especially interested in methods that connect data-rich manufacturing environments with trustworthy decision support."
+    "text": "I am a Postdoctoral Fellow at the University of South Carolina. I study AI systems for manufacturing that analyze industrial data, reason about it, and recommend what to do next, with a person approving each recommended action.\nMy work covers agentic AI and multi-agent systems, physical AI, time-series machine learning, federated learning, and digital twins. I earned my Ph.D. in Industrial Engineering at West Virginia University, where I led the time-series analytics task of a multi-institution NSF-funded project.\nGoogle Scholar | GitHub | LinkedIn | CV"
   },
   {
     "objectID": "index.html#at-a-glance",
     "href": "index.html#at-a-glance",
     "title": "Mojtaba A. Farahani",
     "section": "At a Glance",
-    "text": "At a Glance\nCurrent role: Postdoctoral Fellow, University of South Carolina\nResearch area: Smart manufacturing analytics and industrial AI\nTraining: Ph.D. in Industrial Engineering, West Virginia University\nDissertation: A Data-driven Time-Series Analytics Framework for Smart Manufacturing Systems"
+    "text": "At a Glance\nCurrent role: Postdoctoral Fellow, University of South Carolina\nResearch area: Agentic AI, physical AI, and time-series analytics for smart manufacturing\nTraining: Ph.D. in Industrial Engineering, West Virginia University\nDissertation: A Data-driven Time-Series Analytics Framework for Smart Manufacturing Systems"
   },
   {
     "objectID": "index.html#research-focus",
     "href": "index.html#research-focus",
     "title": "Mojtaba A. Farahani",
     "section": "Research Focus",
-    "text": "Research Focus\n\nTime-series forecasting, classification, and pattern recognition for smart manufacturing.\nMachine learning and deep learning for quality improvement, defect detection, and predictive maintenance.\nAgentic AI, multi-agent systems, and digital twins for manufacturing decision support.\nFederated learning and blockchain-enabled analytics for secure collaborative manufacturing."
+    "text": "Research Focus\n\nAgentic AI and multi-agent systems for manufacturing decision support, with human approval.\nPhysical AI: connecting AI reasoning to robots and equipment on the factory floor.\nTime-series forecasting, classification, and pattern recognition for smart manufacturing.\nMachine learning and deep learning for quality improvement, defect detection, and predictive maintenance.\nFederated learning and blockchain-enabled analytics for secure collaborative manufacturing."
   },
   {
     "objectID": "index.html#selected-work",
     "href": "index.html#selected-work",
     "title": "Mojtaba A. Farahani",
     "section": "Selected Work",
-    "text": "Selected Work\n\nExperimental evaluation of time-series forecasting and classification algorithms for smart manufacturing systems.\nReal-time defect detection and classification in robotic assembly lines.\nDigital twin enabled robot collision detection using time-series forecasting.\nFederated learning and blockchain frameworks for privacy-preserving manufacturing analytics."
+    "text": "Selected Work\n\nMulti-agent system for prescriptive maintenance, published in the Journal of Manufacturing Systems (2026).\nBenchmarks of time-series forecasting and classification algorithms on public manufacturing datasets.\nReal-time defect detection and classification in robotic assembly lines.\nDigital twin enabled robot collision detection using time-series forecasting.\nFederated learning and blockchain frameworks for privacy-preserving manufacturing analytics."
   },
   {
     "objectID": "index.html#navigate",
     "href": "index.html#navigate",
     "title": "Mojtaba A. Farahani",
     "section": "Navigate",
-    "text": "Navigate\n\nNews: Recent updates.\nResearch: Research themes and current directions.\nPublications: Journal articles, conference papers, preprints, and reports.\nProjects: Selected research and applied engineering projects.\nTeaching: Teaching experience and course support.\nCV: Concise web CV and downloadable academic CV.\nContact: Email and professional profiles."
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
-    "section": "",
-    "text": "2026: Published work on hybrid agentic AI and multi-agent systems in smart manufacturing.\n2026: Published work on digital twin enabled robot collision detection using time-series forecasting.\n2026: Published work on blockchain-empowered federated learning applications in smart manufacturing."
-  },
-  {
-    "objectID": "news.html#section",
-    "href": "news.html#section",
-    "title": "News",
-    "section": "",
-    "text": "2026: Published work on hybrid agentic AI and multi-agent systems in smart manufacturing.\n2026: Published work on digital twin enabled robot collision detection using time-series forecasting.\n2026: Published work on blockchain-empowered federated learning applications in smart manufacturing."
-  },
-  {
-    "objectID": "news.html#section-1",
-    "href": "news.html#section-1",
-    "title": "News",
-    "section": "2025",
-    "text": "2025\n\nJanuary 2025: Began as a Postdoctoral Fellow at the University of South Carolina.\n2025: Published work on time-series forecasting in smart manufacturing systems.\n2025: Published work on time-series classification in smart manufacturing systems.\n2025: Published work on real-time defect detection and classification in robotic assembly lines.\nFall 2025: Co-Lecturer for Applied Systems Engineering for Complex Systems, INDE 561, at the University of South Carolina."
-  },
-  {
-    "objectID": "news.html#section-2",
-    "href": "news.html#section-2",
-    "title": "News",
-    "section": "2024",
-    "text": "2024\n\n2024: Completed Ph.D. in Industrial Engineering at West Virginia University.\n2024: Dissertation: A Data-driven Time-Series Analytics Framework for Smart Manufacturing Systems.\n2024: Published work on high-resolution time-series classification in smart manufacturing systems."
-  },
-  {
-    "objectID": "news.html#earlier",
-    "href": "news.html#earlier",
-    "title": "News",
-    "section": "Earlier",
-    "text": "Earlier\n\n2023: Published work on time-series pattern recognition in smart manufacturing systems.\n2021: Published work on image-based quality inspection in smart manufacturing systems."
+    "text": "Navigate\n\nResearch: Research themes and current directions.\nPublications: Journal articles, conference papers, preprints, and reports.\nProjects: Selected research and applied engineering projects.\nTeaching: Teaching experience and course support.\nCV: Concise web CV and downloadable academic CV.\nAchievements: Talks, service, and awards.\nContact: Email and professional profiles."
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Farahani, M. A., Khan, M. I., & Wuest, T. (2026).\nHybrid agentic AI and multi-agent systems in smart manufacturing.\nJournal of Manufacturing Systems, 86, 612-623. DOI\nEl Kalach, F., Farahani, M. A., Samaha, P., Wuest, T., & Harik, R. (2026).\nDigital twin enabled robot collision detection using time series forecasting.\nJournal of Intelligent Manufacturing, 1-18. DOI\nKhan, M. I., Farahani, M. A., & Wuest, T. (2026).\nBlockchain-empowered federated learning applications in smart manufacturing: A literature review.\nJournal of Computing and Information Science in Engineering, 1-61.\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms.\nRobotics and Computer-Integrated Manufacturing, 95, 103010. DOI\nEl Kalach, F., Farahani, M. A., Wuest, T., & Harik, R. (2025).\nReal-time defect detection and classification in robotic assembly lines: A machine learning framework.\nRobotics and Computer-Integrated Manufacturing, 95, 103011. DOI\nMcCormick, M. R., El Kalach, F., Farahani, M. A., Harik, R., & Wuest, T. (2025).\nRocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.\nManufacturing Letters, 44, 1444-1455. DOI\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms.\nRobotics and Computer-Integrated Manufacturing, 91, 102839. DOI\nFarahani, M. A., El Kalach, F., Harik, R., & Wuest, T. (2024).\nHigh-resolution time-series classification in smart manufacturing systems.\nManufacturing Letters, 41, 1170-1181. DOI\nKasilingam, S., Yang, R., Singh, S. K., Farahani, M. A., Rai, R., & Wuest, T. (2024).\nPhysics-based and data-driven hybrid modeling in manufacturing: A review.\nProduction & Manufacturing Research, 12(1), 2305358. DOI\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023).\nTime-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology.\nJournal of Manufacturing Systems, 69, 208-241. DOI\nRahman, M. M., Farahani, M. A., & Wuest, T. (2023).\nMultivariate time-series classification of critical events from industrial drying hopper operations: A deep learning approach.\nJournal of Manufacturing and Materials Processing, 7(5), 164. DOI\nZarin Era, I., Farahani, M. A., Wuest, T., & Liu, Z. (2023).\nMachine learning in Directed Energy Deposition (DED) additive manufacturing: A state-of-the-art review.\nManufacturing Letters, 35(Supplement), 689-700. DOI\nBabic, M., Farahani, M. A., & Wuest, T. (2021).\nImage based quality inspection in smart manufacturing systems: A literature review.\nProcedia CIRP, 103, 262-267. DOI\n\n\n\n\n\nKhan, M. I., Rayhan, M., Farahani, M. A., & Wuest, T. (2025).\nFederated learning for smart manufacturing: Evaluating deep learning architectures for time series forecasting in a collaborative framework.\nIFIP International Conference on Advances in Production Management Systems, 49-61. DOI"
+    "text": "Farahani, M. A., Khan, M. I., & Wuest, T. (2026).\nHybrid agentic AI and multi-agent systems in smart manufacturing.\nJournal of Manufacturing Systems, 86, 612-623. DOI\nEl Kalach, F., Farahani, M. A., Samaha, P., Wuest, T., & Harik, R. (2026).\nDigital twin enabled robot collision detection using time series forecasting.\nJournal of Intelligent Manufacturing, 1-18. DOI\nKhan, M. I., Farahani, M. A., & Wuest, T. (2026).\nBlockchain-empowered federated learning applications in smart manufacturing: A literature review.\nJournal of Computing and Information Science in Engineering, 26(5), 050801. DOI\nKhan, M. I., Little, W., Farahani, M. A., & Wuest, T. (2026).\nTowards trustworthy collaborative AI: A blockchain-based framework for secure data sharing in smart manufacturing systems.\nManufacturing Letters, 49, 1541-1549. DOI\nHarper, A., Islam, M. R., Valdivia, S., Farahani, M. A., Bremer, A., Schwab, J., Huber, M. F., & Wuest, T. (2026).\nMachine learning applications for resistance spot welding in manufacturing.\nManufacturing Letters, 49, 1411-1423. DOI\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms.\nRobotics and Computer-Integrated Manufacturing, 95, 103010. DOI\nEl Kalach, F., Farahani, M. A., Wuest, T., & Harik, R. (2025).\nReal-time defect detection and classification in robotic assembly lines: A machine learning framework.\nRobotics and Computer-Integrated Manufacturing, 95, 103011. DOI\nMcCormick, M. R., El Kalach, F., Farahani, M. A., Harik, R., & Wuest, T. (2025).\nRocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.\nManufacturing Letters, 44, 1444-1455. DOI\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms.\nRobotics and Computer-Integrated Manufacturing, 91, 102839. DOI\nFarahani, M. A., El Kalach, F., Harik, R., & Wuest, T. (2024).\nHigh-resolution time-series classification in smart manufacturing systems.\nManufacturing Letters, 41, 1170-1181. DOI\nKasilingam, S., Yang, R., Singh, S. K., Farahani, M. A., Rai, R., & Wuest, T. (2024).\nPhysics-based and data-driven hybrid modeling in manufacturing: A review.\nProduction & Manufacturing Research, 12(1), 2305358. DOI\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023).\nTime-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology.\nJournal of Manufacturing Systems, 69, 208-241. DOI\nRahman, M. M., Farahani, M. A., & Wuest, T. (2023).\nMultivariate time-series classification of critical events from industrial drying hopper operations: A deep learning approach.\nJournal of Manufacturing and Materials Processing, 7(5), 164. DOI\nZarin Era, I., Farahani, M. A., Wuest, T., & Liu, Z. (2023).\nMachine learning in Directed Energy Deposition (DED) additive manufacturing: A state-of-the-art review.\nManufacturing Letters, 35(Supplement), 689-700. DOI\nBabic, M., Farahani, M. A., & Wuest, T. (2021).\nImage based quality inspection in smart manufacturing systems: A literature review.\nProcedia CIRP, 103, 262-267. DOI\n\n\n\n\n\nIslam, M. R., Harper, A. D., Farahani, M. A., & Wuest, T. (2026).\nA review of digital twin enabled human-robot collaboration in cyber-physical production systems.\nIFIP International Conference on Advances in Production Management Systems (APMS 2026), IFIP AICT 812, 457-472. DOI\nKhan, M. I., Little, W., Farahani, M. A., & Wuest, T. (2026).\nFederated learning in digital supply networks.\n23rd IFAC World Congress (IFAC WC 2026), Busan, Republic of Korea. Paper\nKhan, M. I., Rayhan, M., Farahani, M. A., & Wuest, T. (2025).\nFederated learning for smart manufacturing: Evaluating deep learning architectures for time series forecasting in a collaborative framework.\nIFIP International Conference on Advances in Production Management Systems, 49-61. DOI"
   },
   {
     "objectID": "publications.html#published-papers",
     "href": "publications.html#published-papers",
     "title": "Publications",
     "section": "",
-    "text": "Farahani, M. A., Khan, M. I., & Wuest, T. (2026).\nHybrid agentic AI and multi-agent systems in smart manufacturing.\nJournal of Manufacturing Systems, 86, 612-623. DOI\nEl Kalach, F., Farahani, M. A., Samaha, P., Wuest, T., & Harik, R. (2026).\nDigital twin enabled robot collision detection using time series forecasting.\nJournal of Intelligent Manufacturing, 1-18. DOI\nKhan, M. I., Farahani, M. A., & Wuest, T. (2026).\nBlockchain-empowered federated learning applications in smart manufacturing: A literature review.\nJournal of Computing and Information Science in Engineering, 1-61.\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms.\nRobotics and Computer-Integrated Manufacturing, 95, 103010. DOI\nEl Kalach, F., Farahani, M. A., Wuest, T., & Harik, R. (2025).\nReal-time defect detection and classification in robotic assembly lines: A machine learning framework.\nRobotics and Computer-Integrated Manufacturing, 95, 103011. DOI\nMcCormick, M. R., El Kalach, F., Farahani, M. A., Harik, R., & Wuest, T. (2025).\nRocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.\nManufacturing Letters, 44, 1444-1455. DOI\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms.\nRobotics and Computer-Integrated Manufacturing, 91, 102839. DOI\nFarahani, M. A., El Kalach, F., Harik, R., & Wuest, T. (2024).\nHigh-resolution time-series classification in smart manufacturing systems.\nManufacturing Letters, 41, 1170-1181. DOI\nKasilingam, S., Yang, R., Singh, S. K., Farahani, M. A., Rai, R., & Wuest, T. (2024).\nPhysics-based and data-driven hybrid modeling in manufacturing: A review.\nProduction & Manufacturing Research, 12(1), 2305358. DOI\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023).\nTime-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology.\nJournal of Manufacturing Systems, 69, 208-241. DOI\nRahman, M. M., Farahani, M. A., & Wuest, T. (2023).\nMultivariate time-series classification of critical events from industrial drying hopper operations: A deep learning approach.\nJournal of Manufacturing and Materials Processing, 7(5), 164. DOI\nZarin Era, I., Farahani, M. A., Wuest, T., & Liu, Z. (2023).\nMachine learning in Directed Energy Deposition (DED) additive manufacturing: A state-of-the-art review.\nManufacturing Letters, 35(Supplement), 689-700. DOI\nBabic, M., Farahani, M. A., & Wuest, T. (2021).\nImage based quality inspection in smart manufacturing systems: A literature review.\nProcedia CIRP, 103, 262-267. DOI\n\n\n\n\n\nKhan, M. I., Rayhan, M., Farahani, M. A., & Wuest, T. (2025).\nFederated learning for smart manufacturing: Evaluating deep learning architectures for time series forecasting in a collaborative framework.\nIFIP International Conference on Advances in Production Management Systems, 49-61. DOI"
+    "text": "Farahani, M. A., Khan, M. I., & Wuest, T. (2026).\nHybrid agentic AI and multi-agent systems in smart manufacturing.\nJournal of Manufacturing Systems, 86, 612-623. DOI\nEl Kalach, F., Farahani, M. A., Samaha, P., Wuest, T., & Harik, R. (2026).\nDigital twin enabled robot collision detection using time series forecasting.\nJournal of Intelligent Manufacturing, 1-18. DOI\nKhan, M. I., Farahani, M. A., & Wuest, T. (2026).\nBlockchain-empowered federated learning applications in smart manufacturing: A literature review.\nJournal of Computing and Information Science in Engineering, 26(5), 050801. DOI\nKhan, M. I., Little, W., Farahani, M. A., & Wuest, T. (2026).\nTowards trustworthy collaborative AI: A blockchain-based framework for secure data sharing in smart manufacturing systems.\nManufacturing Letters, 49, 1541-1549. DOI\nHarper, A., Islam, M. R., Valdivia, S., Farahani, M. A., Bremer, A., Schwab, J., Huber, M. F., & Wuest, T. (2026).\nMachine learning applications for resistance spot welding in manufacturing.\nManufacturing Letters, 49, 1411-1423. DOI\nFarahani, M. A., El Kalach, F., Harper, A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series forecasting in smart manufacturing systems: An experimental evaluation of the state-of-the-art algorithms.\nRobotics and Computer-Integrated Manufacturing, 95, 103010. DOI\nEl Kalach, F., Farahani, M. A., Wuest, T., & Harik, R. (2025).\nReal-time defect detection and classification in robotic assembly lines: A machine learning framework.\nRobotics and Computer-Integrated Manufacturing, 95, 103011. DOI\nMcCormick, M. R., El Kalach, F., Farahani, M. A., Harik, R., & Wuest, T. (2025).\nRocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.\nManufacturing Letters, 44, 1444-1455. DOI\nFarahani, M. A., McCormick, M. R., Harik, R., & Wuest, T. (2025).\nTime-series classification in smart manufacturing systems: An experimental evaluation of state-of-the-art machine learning algorithms.\nRobotics and Computer-Integrated Manufacturing, 91, 102839. DOI\nFarahani, M. A., El Kalach, F., Harik, R., & Wuest, T. (2024).\nHigh-resolution time-series classification in smart manufacturing systems.\nManufacturing Letters, 41, 1170-1181. DOI\nKasilingam, S., Yang, R., Singh, S. K., Farahani, M. A., Rai, R., & Wuest, T. (2024).\nPhysics-based and data-driven hybrid modeling in manufacturing: A review.\nProduction & Manufacturing Research, 12(1), 2305358. DOI\nFarahani, M. A., McCormick, M. R., Gianinny, R., Hudacheck, F., Harik, R., Liu, Z., & Wuest, T. (2023).\nTime-series pattern recognition in Smart Manufacturing Systems: A literature review and ontology.\nJournal of Manufacturing Systems, 69, 208-241. DOI\nRahman, M. M., Farahani, M. A., & Wuest, T. (2023).\nMultivariate time-series classification of critical events from industrial drying hopper operations: A deep learning approach.\nJournal of Manufacturing and Materials Processing, 7(5), 164. DOI\nZarin Era, I., Farahani, M. A., Wuest, T., & Liu, Z. (2023).\nMachine learning in Directed Energy Deposition (DED) additive manufacturing: A state-of-the-art review.\nManufacturing Letters, 35(Supplement), 689-700. DOI\nBabic, M., Farahani, M. A., & Wuest, T. (2021).\nImage based quality inspection in smart manufacturing systems: A literature review.\nProcedia CIRP, 103, 262-267. DOI\n\n\n\n\n\nIslam, M. R., Harper, A. D., Farahani, M. A., & Wuest, T. (2026).\nA review of digital twin enabled human-robot collaboration in cyber-physical production systems.\nIFIP International Conference on Advances in Production Management Systems (APMS 2026), IFIP AICT 812, 457-472. DOI\nKhan, M. I., Little, W., Farahani, M. A., & Wuest, T. (2026).\nFederated learning in digital supply networks.\n23rd IFAC World Congress (IFAC WC 2026), Busan, Republic of Korea. Paper\nKhan, M. I., Rayhan, M., Farahani, M. A., & Wuest, T. (2025).\nFederated learning for smart manufacturing: Evaluating deep learning architectures for time series forecasting in a collaborative framework.\nIFIP International Conference on Advances in Production Management Systems, 49-61. DOI"
   },
   {
-    "objectID": "publications.html#manuscripts-under-review-and-working-papers",
-    "href": "publications.html#manuscripts-under-review-and-working-papers",
+    "objectID": "publications.html#in-press",
+    "href": "publications.html#in-press",
     "title": "Publications",
-    "section": "Manuscripts Under Review and Working Papers",
-    "text": "Manuscripts Under Review and Working Papers\nManuscripts under review and working papers will be added as they become available."
+    "section": "In Press",
+    "text": "In Press\n\nKhan, M. I., Little, W., Harper, A. D., Farahani, M. A., & Wuest, T.\nFederated learning for smart manufacturing: Comparative evaluation of deep learning models for federated remaining useful life prediction.\nJournal of Intelligent Manufacturing."
   },
   {
     "objectID": "publications.html#technical-reports-and-preprints",
     "href": "publications.html#technical-reports-and-preprints",
     "title": "Publications",
     "section": "Technical Reports and Preprints",
-    "text": "Technical Reports and Preprints\n\nFarahani, M. A. & McKendall, A. (2023).\nA genetic algorithm meta-heuristic for a generalized quadratic assignment problem.\narXiv preprint arXiv:2308.07828v2. arXiv\nFarahani, M. A. & Eslaminokandeh, T. (2023).\nMultivariate time series classification with dual attention network.\narXiv preprint arXiv:2308.13968. arXiv\nFarahani, M. A. & Wuest, T.\nUnlocking efficiency.\nTechnical report."
+    "text": "Technical Reports and Preprints\n\nFarahani, M. A. & McKendall, A. (2023).\nA genetic algorithm meta-heuristic for a generalized quadratic assignment problem.\narXiv preprint arXiv:2308.07828v2. arXiv\nFarahani, M. A. & Eslaminokandeh, T. (2023).\nMultivariate time series classification with dual attention network.\narXiv preprint arXiv:2308.13968. arXiv\nFarahani, M. A. & Wuest, T. (2025).\nUnlocking efficiency: A practical guide to AI-powered time-series analytics in smart manufacturing.\nTechnical report. ResearchGate"
   },
   {
     "objectID": "teaching.html",
@@ -305,14 +284,14 @@
     "href": "teaching.html#university-of-south-carolina",
     "title": "Teaching",
     "section": "University of South Carolina",
-    "text": "University of South Carolina\n\nApplied Systems Engineering for Complex Systems, INDE 561\nCo-Lecturer, Fall 2025\n\nDesigned and delivered lab sessions on AI/ML and data-driven methods for systems modeling.\nAssisted in developing capstone project curriculum.\nGuided student teams through real-world engineering problem-solving.\n\nTeaching contributions included laboratory instruction, applied examples, student project guidance, and support for course material development."
+    "text": "University of South Carolina\n\nApplied Systems Engineering for Complex Systems, INDE 561\nCo-Lecturer, Fall 2025\n\nDesigned and delivered lab sessions on AI/ML and data-driven methods for systems modeling.\nGuided student teams on the course’s capstone projects, working through real-world engineering problems.\nDesigned quiz content and assessments."
   },
   {
     "objectID": "teaching.html#west-virginia-university",
     "href": "teaching.html#west-virginia-university",
     "title": "Teaching",
     "section": "West Virginia University",
-    "text": "West Virginia University\n\nGraduate Teaching Assistant\nCourses supported:\n\nSystems Engineering\nManufacturing Processes\nAdvanced Analysis of Engineering Data\n\nResponsibilities included office hours, grading, instructional support, feedback, and student mentoring."
+    "text": "West Virginia University\n\nGraduate Teaching Assistant, 2021\nCourses supported:\n\nSystems Engineering\nManufacturing Processes\nAdvanced Analysis of Engineering Data\n\nResponsibilities included office hours, grading, instructional support, feedback, and student mentoring."
   },
   {
     "objectID": "teaching.html#teaching-interests",
@@ -340,41 +319,41 @@
     "href": "achievements.html#research-contributions",
     "title": "Achievements",
     "section": "Research Contributions",
-    "text": "Research Contributions\n\nPublished research on time-series forecasting, classification, and pattern recognition in smart manufacturing systems.\nContributed to research on real-time defect detection in robotic assembly lines.\nContributed to research on digital twin enabled robot collision detection.\nContributed to research on federated learning and blockchain-enabled collaborative manufacturing analytics."
+    "text": "Research Contributions\n\nDesigned a multi-agent AI framework for prescriptive maintenance with human approval (Journal of Manufacturing Systems, 2026).\nPublished research on time-series forecasting, classification, and pattern recognition in smart manufacturing systems.\nLed the time-series analytics, with collaborators, in research on real-time defect detection in robotic assembly lines.\nContributed to research on digital twin enabled robot collision detection.\nContributed to research on federated learning and blockchain-enabled collaborative manufacturing analytics."
   },
   {
     "objectID": "achievements.html#teaching-and-mentoring",
     "href": "achievements.html#teaching-and-mentoring",
     "title": "Achievements",
     "section": "Teaching and Mentoring",
-    "text": "Teaching and Mentoring\n\nCo-Lecturer for Applied Systems Engineering for Complex Systems, INDE 561, University of South Carolina, Fall 2025.\nGraduate Teaching Assistant at West Virginia University for systems engineering, manufacturing processes, and engineering data analysis courses.\nMentored and guided student teams through real-world engineering problem-solving and capstone-style project work."
+    "text": "Teaching and Mentoring\n\nCo-Lecturer for Applied Systems Engineering for Complex Systems, INDE 561, University of South Carolina, Fall 2025.\nGraduate Teaching Assistant at West Virginia University for systems engineering, manufacturing processes, and engineering data analysis courses.\nGuided student teams on capstone projects in INDE 561.\nAdvise three Ph.D. students and have mentored graduate and undergraduate researchers in industrial AI, agentic AI, and time-series analytics."
   },
   {
     "objectID": "achievements.html#grants-and-funded-projects",
     "href": "achievements.html#grants-and-funded-projects",
     "title": "Achievements",
     "section": "Grants and Funded Projects",
-    "text": "Grants and Funded Projects\n\nContributed to NSF-funded research on manufacturing time-series analytics at West Virginia University."
+    "text": "Grants and Funded Projects\n\nLed the “Manufacturing Time-series Analytics” task in a multi-institution NSF-funded project at West Virginia University (Grant No. 2119654)."
   },
   {
     "objectID": "achievements.html#professional-service",
     "href": "achievements.html#professional-service",
     "title": "Achievements",
     "section": "Professional Service",
-    "text": "Professional Service\n\nReviewer service, conference activities, and professional society involvement will be added as the record is updated."
+    "text": "Professional Service\n\nPeer reviewer for journals and conferences including the Journal of Manufacturing Systems, Robotics and Computer-Integrated Manufacturing, NAMRC, ASME, and MDPI."
   },
   {
-    "objectID": "achievements.html#invited-talks-and-presentations",
-    "href": "achievements.html#invited-talks-and-presentations",
+    "objectID": "achievements.html#conference-presentations",
+    "href": "achievements.html#conference-presentations",
     "title": "Achievements",
-    "section": "Invited Talks and Presentations",
-    "text": "Invited Talks and Presentations\n\nInvited talks, conference presentations, seminars, and workshops will be added as the record is updated."
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\nINFORMS Annual Meeting 2025, Atlanta, GA. Time-Series Analytics in Smart Manufacturing Systems.\nINFORMS Annual Meeting 2024, Seattle, WA. Time-Series Classification in Smart Manufacturing Systems.\nNAMRC 52 (2024), Knoxville, TN. High-Resolution Time-Series Classification in Smart Manufacturing Systems."
   },
   {
     "objectID": "achievements.html#awards-and-honors",
     "href": "achievements.html#awards-and-honors",
     "title": "Achievements",
     "section": "Awards and Honors",
-    "text": "Awards and Honors\n\nAwards, honors, and recognitions will be added as the record is updated."
+    "text": "Awards and Honors\n\nHonorary Member, Alpha Pi Mu Industrial Engineering Honor Society, 2023.\nRanked in the top 1% of 10,000 applicants, nationwide university entrance exam for the M.Sc. in Industrial Engineering, 2009.\nSelected as the Most Creative Student of the University, 2008."
   }
 ]

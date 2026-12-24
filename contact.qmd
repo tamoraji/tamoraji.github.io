@@ -20,14 +20,14 @@ Personal: [askarzadeh.mojtaba@gmail.com](mailto:askarzadeh.mojtaba@gmail.com)
 
 I am especially interested in collaboration related to:
 
+- Agentic AI and multi-agent systems.
+- Physical AI for manufacturing.
 - Smart manufacturing analytics.
 - Manufacturing time-series forecasting and classification.
 - Machine learning and deep learning for industrial systems.
 - Digital twins and robotic manufacturing systems.
-- Agentic AI and multi-agent systems.
 - Federated learning and blockchain-enabled collaborative manufacturing.
 
 ## Location
 
-University of South Carolina  
-Columbia, South Carolina, USA
+Boston, Massachusetts, USA

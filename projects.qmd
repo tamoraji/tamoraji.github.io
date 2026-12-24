@@ -2,6 +2,28 @@
 title: "Projects"
 ---
 
+## Multi-Agent System for Prescriptive Maintenance
+
+An LLM planner agent selects tools and sequences perception, preprocessing, analysis, and optimization agents to turn machine data into a maintenance plan. A person approves, edits, or rejects the plan, and every decision is logged.
+
+**Methods:** LLM planning (Gemini, or local models through Ollama), multi-agent systems, output validation with rule-based fallback, human approval.
+
+**Contribution:** designed the framework and built the system, then ran it end to end on two public manufacturing datasets.
+
+**Code:** [smart_manufacturing_mas_code](https://github.com/tamoraji/smart_manufacturing_mas_code)
+
+**Related output:** *Hybrid agentic AI and multi-agent systems in smart manufacturing,* Journal of Manufacturing Systems, 2026.
+
+## Multi-Factory Monitoring and Simulation
+
+This system shows two university factory testbeds, at West Virginia University and the University of South Carolina, in one dashboard with the same KPIs. It replays recorded sensor data, raises alerts, logs analyst decisions, and compares monitored performance with simulated scenarios.
+
+**Methods:** Python, Docker, MQTT, InfluxDB, JavaScript, discrete-time KPI simulation.
+
+**Contribution:** built the KPI, alert, decision, simulation, and dashboard layers on the Testbed as a Service (TaaS) framework by McCormick and Wuest.
+
+**Code:** [multi-factory-monitor](https://github.com/tamoraji/multi-factory-monitor)
+
 ## Time-Series Analytics for Smart Manufacturing
 
 This project develops data-driven methods for extracting operational insight from manufacturing time-series data. The work focuses on forecasting, classification, pattern recognition, anomaly detection, and model evaluation in smart manufacturing environments.
@@ -10,11 +32,13 @@ This project develops data-driven methods for extracting operational insight fro
 
 **Contribution:** built and evaluated analytics workflows that help connect high-frequency manufacturing data with process monitoring, predictive maintenance, and quality improvement.
 
+**Code:** [PyTSF-MfG](https://github.com/tamoraji/PyTSF-MfG) (forecasting) and [TSC_Repo](https://github.com/tamoraji/TSC_Repo) (classification)
+
 **Related outputs:** publications on time-series forecasting, classification, high-resolution classification, and pattern recognition in smart manufacturing systems.
 
 ## Manufacturing Time-Series Analytics in NSF-Funded Research
 
-This work contributed to NSF-funded research on manufacturing analytics at West Virginia University. The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.
+This work contributed to NSF-funded research on manufacturing analytics at West Virginia University (NSF Grant No. 2119654). The project emphasized rigorous experimental evaluation of algorithms for manufacturing time-series data and practical guidance for selecting methods in smart manufacturing applications.
 
 **Methods:** benchmark design, experimental evaluation, manufacturing datasets, statistical and machine learning models, deep learning architectures.
 
@@ -28,7 +52,7 @@ This project applies machine learning to real-time defect detection and classifi
 
 **Methods:** supervised machine learning, feature extraction, classification, real-time monitoring, robotic assembly data analysis.
 
-**Contribution:** contributed to an ML framework for detecting and classifying defects during robotic assembly operations.
+**Contribution:** led the time-series analytics, with collaborators, in an ML framework for detecting and classifying defects during robotic assembly.
 
 **Related output:** *Real-time defect detection and classification in robotic assembly lines: A machine learning framework.*
 
@@ -38,9 +62,9 @@ This project explores secure collaborative AI for manufacturing systems where or
 
 **Methods:** federated learning, blockchain, deep learning for time-series forecasting, privacy-preserving analytics, collaborative manufacturing systems.
 
-**Contribution:** investigates how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.
+**Contribution:** advises research on how federated learning and blockchain can support trustworthy model training and coordination across distributed manufacturing partners.
 
-**Related outputs:** publications on federated learning for smart manufacturing and blockchain-empowered federated learning applications.
+**Related outputs:** publications on federated learning for smart manufacturing, digital supply networks, and blockchain-based data sharing.
 
 ## Rocket Assembly Line Testbed as a Service
 
@@ -52,16 +76,6 @@ This project studies data acquisition strategies and testbed-as-a-service models
 
 **Related output:** *Rocket assembly line testbed as a service (TaaS): A comparison of data acquisition strategies.*
 
-## Agentic AI and Multi-Agent Systems in Smart Manufacturing
-
-This project investigates how agentic AI and multi-agent systems can support decision-making in smart manufacturing. The work focuses on coordinating autonomous or semi-autonomous agents for diagnosis, planning, maintenance, and system-level decision support.
-
-**Methods:** agentic AI, multi-agent systems, industrial AI, smart manufacturing decision support.
-
-**Contribution:** frames the role of agent-based intelligence in manufacturing systems and identifies opportunities for hybrid human-AI and multi-agent workflows.
-
-**Related output:** *Hybrid agentic AI and multi-agent systems in smart manufacturing.*
-
 ## Digital Twin Enabled Robot Collision Detection
 
 This project connects digital twins, robot monitoring, and time-series forecasting to detect and anticipate collision-related behavior in robotic systems.
@@ -71,3 +85,13 @@ This project connects digital twins, robot monitoring, and time-series forecasti
 **Contribution:** contributed to a digital twin enabled approach for robot collision detection using time-series forecasting methods.
 
 **Related output:** *Digital twin enabled robot collision detection using time series forecasting.*
+
+## SMResearchClaw: LLM Research-Assistant Workbench
+
+This workbench extends the open-source AutoResearchClaw. It turns a research question into a supervised literature review or paper, with human approval at each gate.
+
+**Methods:** Python, FastAPI, LLM APIs, claim-to-source checking.
+
+**Contribution:** built a citation-integrity gate that checks claims against their sources and blocks fabricated or out-of-corpus citations.
+
+**Status:** in development; the code is not public.

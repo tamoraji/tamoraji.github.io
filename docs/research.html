@@ -97,10 +97,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./news.html"> 
-<span class="menu-text">News</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="./research.html" aria-current="page"> 
 <span class="menu-text">Research</span></a>
   </li>  
@@ -148,10 +144,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#core-questions" id="toc-core-questions" class="nav-link" data-scroll-target="#core-questions">Core Questions</a></li>
   <li><a href="#research-themes" id="toc-research-themes" class="nav-link" data-scroll-target="#research-themes">Research Themes</a>
   <ul class="collapse">
+  <li><a href="#agentic-ai-and-multi-agent-systems" id="toc-agentic-ai-and-multi-agent-systems" class="nav-link" data-scroll-target="#agentic-ai-and-multi-agent-systems">Agentic AI and Multi-Agent Systems</a></li>
+  <li><a href="#physical-ai-for-manufacturing" id="toc-physical-ai-for-manufacturing" class="nav-link" data-scroll-target="#physical-ai-for-manufacturing">Physical AI for Manufacturing</a></li>
   <li><a href="#time-series-analytics-for-smart-manufacturing" id="toc-time-series-analytics-for-smart-manufacturing" class="nav-link" data-scroll-target="#time-series-analytics-for-smart-manufacturing">Time-Series Analytics for Smart Manufacturing</a></li>
   <li><a href="#industrial-ai-and-machine-learning" id="toc-industrial-ai-and-machine-learning" class="nav-link" data-scroll-target="#industrial-ai-and-machine-learning">Industrial AI and Machine Learning</a></li>
   <li><a href="#deep-learning-for-manufacturing-analytics" id="toc-deep-learning-for-manufacturing-analytics" class="nav-link" data-scroll-target="#deep-learning-for-manufacturing-analytics">Deep Learning for Manufacturing Analytics</a></li>
-  <li><a href="#agentic-ai-and-multi-agent-systems" id="toc-agentic-ai-and-multi-agent-systems" class="nav-link" data-scroll-target="#agentic-ai-and-multi-agent-systems">Agentic AI and Multi-Agent Systems</a></li>
   <li><a href="#digital-twins-and-digital-supply-networks" id="toc-digital-twins-and-digital-supply-networks" class="nav-link" data-scroll-target="#digital-twins-and-digital-supply-networks">Digital Twins and Digital Supply Networks</a></li>
   <li><a href="#federated-learning-and-blockchain-for-secure-collaboration" id="toc-federated-learning-and-blockchain-for-secure-collaboration" class="nav-link" data-scroll-target="#federated-learning-and-blockchain-for-secure-collaboration">Federated Learning and Blockchain for Secure Collaboration</a></li>
   </ul></li>
@@ -183,7 +180,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="research-overview" class="level2">
 <h2 class="anchored" data-anchor-id="research-overview">Research Overview</h2>
-<p>My research develops data-driven and AI-enabled methods for smart manufacturing systems. I work at the intersection of industrial engineering, time-series analytics, machine learning, deep learning, and collaborative manufacturing intelligence, with an emphasis on methods that can support real manufacturing decisions.</p>
+<p>My research develops AI methods for smart manufacturing systems. I work on agentic AI, physical AI, time-series analytics, and federated learning, with an emphasis on methods that support real manufacturing decisions and keep a person in charge of them.</p>
 <p>The central goal of my work is to help manufacturing systems use data more effectively: to forecast system behavior, classify events, detect quality issues, support predictive maintenance, coordinate distributed decision-making, and improve resilience across production and supply-network environments.</p>
 </section>
 <section id="core-questions" class="level2">
@@ -198,6 +195,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="research-themes" class="level2">
 <h2 class="anchored" data-anchor-id="research-themes">Research Themes</h2>
+<section id="agentic-ai-and-multi-agent-systems" class="level3">
+<h3 class="anchored" data-anchor-id="agentic-ai-and-multi-agent-systems">Agentic AI and Multi-Agent Systems</h3>
+<p>I study how AI agents can support diagnosis, planning, and maintenance in manufacturing. In our 2026 paper in the <em>Journal of Manufacturing Systems</em>, an LLM planner agent coordinates perception, preprocessing, analytics, and optimization agents for prescriptive maintenance, and a person approves each recommended action. The <a href="https://github.com/tamoraji/smart_manufacturing_mas_code">code is on GitHub</a>.</p>
+</section>
+<section id="physical-ai-for-manufacturing" class="level3">
+<h3 class="anchored" data-anchor-id="physical-ai-for-manufacturing">Physical AI for Manufacturing</h3>
+<p>I work on agentic AI architectures that connect LLM-driven reasoning to execution on the factory floor. This includes advising research that extends federated learning to robotic environments with NVIDIA Isaac Sim and ROS 2.</p>
+</section>
 <section id="time-series-analytics-for-smart-manufacturing" class="level3">
 <h3 class="anchored" data-anchor-id="time-series-analytics-for-smart-manufacturing">Time-Series Analytics for Smart Manufacturing</h3>
 <p>Manufacturing systems generate high-frequency, multivariate, and heterogeneous time-series data. My work studies forecasting, classification, anomaly detection, and pattern recognition methods that help translate these streams into process insight and operational decisions.</p>
@@ -213,15 +218,10 @@ ul.task-list li input[type="checkbox"] {
 <p>My research uses deep learning for forecasting, classification, predictive maintenance, and quality improvement. I am interested in models that can handle temporal dependencies, noisy measurements, and changing manufacturing conditions.</p>
 <p>Current work includes deep learning architectures for manufacturing time-series forecasting and classification, including collaborative settings where data is distributed across partners.</p>
 </section>
-<section id="agentic-ai-and-multi-agent-systems" class="level3">
-<h3 class="anchored" data-anchor-id="agentic-ai-and-multi-agent-systems">Agentic AI and Multi-Agent Systems</h3>
-<p>I study Agentic AI and multi-agent systems for decision support in manufacturing. This includes exploring how autonomous and semi-autonomous agents can support diagnosis, planning, maintenance, and coordination across complex production environments.</p>
-<p>This direction examines how agent-based intelligence can complement human expertise and existing industrial systems.</p>
-</section>
 <section id="digital-twins-and-digital-supply-networks" class="level3">
 <h3 class="anchored" data-anchor-id="digital-twins-and-digital-supply-networks">Digital Twins and Digital Supply Networks</h3>
 <p>Digital twins and digital supply networks can connect physical operations with analytical models, simulation, and system-level visibility. My work explores how these technologies can support manufacturing resilience, collaboration, and performance improvement.</p>
-<p>Related work includes digital twin enabled robot monitoring and time-series forecasting for collision detection.</p>
+<p>Related work includes digital twin enabled robot collision detection with time-series forecasting, and a review of digital twin enabled human-robot collaboration.</p>
 </section>
 <section id="federated-learning-and-blockchain-for-secure-collaboration" class="level3">
 <h3 class="anchored" data-anchor-id="federated-learning-and-blockchain-for-secure-collaboration">Federated Learning and Blockchain for Secure Collaboration</h3>
@@ -232,7 +232,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="current-directions" class="level2">
 <h2 class="anchored" data-anchor-id="current-directions">Current Directions</h2>
 <ul>
-<li><strong>Agentic AI for smart manufacturing:</strong> studying how agentic AI and multi-agent systems can support planning, diagnosis, coordination, and decision support.</li>
+<li><strong>Agentic and physical AI for smart manufacturing:</strong> connecting LLM-driven reasoning to human-approved actions in manufacturing.</li>
 <li><strong>Secure collaborative manufacturing analytics:</strong> integrating federated learning, blockchain, and deep learning for privacy-preserving industrial AI.</li>
 <li><strong>Digital twins and robotic systems:</strong> using time-series forecasting and digital twin models for robot monitoring and collision detection.</li>
 <li><strong>Practical AI/ML guidance for industry:</strong> developing applied guidance for manufacturing organizations adopting time-series analytics, machine learning, and deep learning.</li>

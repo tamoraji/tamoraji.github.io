@@ -12,8 +12,9 @@ This page highlights selected academic, research, teaching, and professional ach
 
 ## Research Contributions
 
+- Designed a multi-agent AI framework for prescriptive maintenance with human approval (*Journal of Manufacturing Systems*, 2026).
 - Published research on time-series forecasting, classification, and pattern recognition in smart manufacturing systems.
-- Contributed to research on real-time defect detection in robotic assembly lines.
+- Led the time-series analytics, with collaborators, in research on real-time defect detection in robotic assembly lines.
 - Contributed to research on digital twin enabled robot collision detection.
 - Contributed to research on federated learning and blockchain-enabled collaborative manufacturing analytics.
 
@@ -21,20 +22,25 @@ This page highlights selected academic, research, teaching, and professional ach
 
 - Co-Lecturer for Applied Systems Engineering for Complex Systems, INDE 561, University of South Carolina, Fall 2025.
 - Graduate Teaching Assistant at West Virginia University for systems engineering, manufacturing processes, and engineering data analysis courses.
-- Mentored and guided student teams through real-world engineering problem-solving and capstone-style project work.
+- Guided student teams on capstone projects in INDE 561.
+- Advise three Ph.D. students and have mentored graduate and undergraduate researchers in industrial AI, agentic AI, and time-series analytics.
 
 ## Grants and Funded Projects
 
-- Contributed to NSF-funded research on manufacturing time-series analytics at West Virginia University.
+- Led the "Manufacturing Time-series Analytics" task in a multi-institution NSF-funded project at West Virginia University (Grant No. 2119654).
 
 ## Professional Service
 
-- Reviewer service, conference activities, and professional society involvement will be added as the record is updated.
+- Peer reviewer for journals and conferences including the *Journal of Manufacturing Systems*, *Robotics and Computer-Integrated Manufacturing*, NAMRC, ASME, and MDPI.
 
-## Invited Talks and Presentations
+## Conference Presentations
 
-- Invited talks, conference presentations, seminars, and workshops will be added as the record is updated.
+- **INFORMS Annual Meeting 2025**, Atlanta, GA. *Time-Series Analytics in Smart Manufacturing Systems.*
+- **INFORMS Annual Meeting 2024**, Seattle, WA. *Time-Series Classification in Smart Manufacturing Systems.*
+- **NAMRC 52** (2024), Knoxville, TN. *High-Resolution Time-Series Classification in Smart Manufacturing Systems.*
 
 ## Awards and Honors
 
-- Awards, honors, and recognitions will be added as the record is updated.
+- Honorary Member, Alpha Pi Mu Industrial Engineering Honor Society, 2023.
+- Ranked in the top 1% of 10,000 applicants, nationwide university entrance exam for the M.Sc. in Industrial Engineering, 2009.
+- Selected as the Most Creative Student of the University, 2008.
